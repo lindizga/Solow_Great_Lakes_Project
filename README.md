@@ -1,7 +1,7 @@
 # Technology, Capital Accumulation, and the Solow Growth Model
 
 ## Research question
-How does improvement in technology affect capital accumulation the Solow growth model?
+How does improvement in technology affect capital accumulation in the Solow growth model?
 
 ## What the program calculates
 The model uses a Cobb-Douglas production function in per-worker terms:
